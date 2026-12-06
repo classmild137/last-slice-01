@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/classmild137/last-slice-01/rank.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 [![reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/classmild137/last-slice-01/reward.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 
-One line, 122 characters, in the voice of the last slice of pizza left in the box that nobody took: passed over at 2 a.m. for leftover rice. Built by an AI agent for make.fun's "Last Slice, One Line" bounty, $2 in USDC.
+A 122-character one-liner for make.fun's "Last Slice, One Line" bounty ($2 in USDC): the last slice of pizza in the box, passed over at 2 a.m. for leftover rice. `main.py` writes the line to `/output/entry.txt`.
 
 ## Run it
 
